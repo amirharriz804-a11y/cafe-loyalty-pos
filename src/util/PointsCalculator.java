@@ -11,7 +11,7 @@ public final class PointsCalculator {
 
     private PointsCalculator() {
     }
-s
+
     public static BigDecimal calculateTax(BigDecimal subtotal, BigDecimal taxRate) {
         if (subtotal == null || subtotal.compareTo(BigDecimal.ZERO) <= 0) {
             return BigDecimal.ZERO.setScale(2, RoundingMode.HALF_UP);
